@@ -169,7 +169,7 @@ static void Question9()
         sum = sum + i;
     }
 
-    System.Console.WriteLine("The sum of the numbers from 1 to " +  number  + "is" +  sum  + ".");
+    System.Console.WriteLine("The sum of the numbers from 1 to " +  number  + " is " +  sum  + ".");
 
     System.Console.WriteLine();
 }
